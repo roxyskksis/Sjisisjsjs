@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Şeyma’ya Tatlı Bir Özür 💖</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap');
+
+  body {
+    background: linear-gradient(135deg, #ffb6c1, #ffe4e1);
+    font-family: 'Quicksand', sans-serif;
+    color: #4a2c2a;
+    text-align: center;
+    padding: 30px;
+    animation: fadeIn 1.5s ease-in-out;
+  }
+
+  h1 {
+    font-size: 2.3em;
+    color: #ff4081;
+    text-shadow: 2px 2px #fff;
+    animation: bounce 2s infinite alternate;
+  }
+
+  p {
+    font-size: 1.1em;
+    margin: 15px 0;
+    line-height: 1.5;
+  }
+
+  .heart {
+    font-size: 3em;
+    animation: pulse 1.2s infinite;
+  }
+
+  .card {
+    background: rgba(255,255,255,0.85);
+    border-radius: 20px;
+    padding: 25px;
+    margin-top: 25px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    display: inline-block;
+  }
+
+  button {
+    background: #ff69b4;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    background: #ff1493;
+    transform: scale(1.1);
+  }
+
+  #envelope {
+    display: none;
+    margin-top: 30px;
+    cursor: pointer;
+    animation: fadeIn 1s;
+  }
+
+  .envelope {
+    width: 100px;
+    height: 70px;
+    background: #ff8fab;
+    position: relative;
+    margin: auto;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  }
+
+  .envelope::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #ffc1cc, #ffb6c1);
+    clip-path: polygon(0 0, 100% 0, 50% 50%);
+    border-radius: 5px 5px 0 0;
+  }
+
+  #poem {
+    display: none;
+    margin-top: 25px;
+    background: rgba(255,255,255,0.9);
+    border-radius: 15px;
+    padding: 20px;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    animation: slideUp 1s;
+  }
+
+  @keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+  }
+
+  @keyframes bounce {
+    from {transform: translateY(0);}
+    to {transform: translateY(-10px);}
+  }
+
+  @keyframes pulse {
+    0% {transform: scale(1);}
+    50% {transform: scale(1.2);}
+    100% {transform: scale(1);}
+  }
+
+  @keyframes slideUp {
+    from {transform: translateY(20px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+  }
+</style>
+</head>
+<body>
+
+  <h1>💖 Şeyma’ya Tatlı Bir Özür 💖</h1>
+
+  <div class="card">
+    <p>Şeyma, güzel dostum, bana biraz kırgınsın biliyorum…</p>
+    <p>Belki bir söz, belki bir susuş… ama inan, kötü niyetim yoktu 🙈</p>
+    <p>Seninle gülmek en güzel şeylerden biri 💫</p>
+    <p>O yüzden gel barışalım, eski günlerdeki gibi eğlenelim 🎈</p>
+    
+    <p style="font-style: italic; margin-top: 20px;">
+      🌸 Küslük bir bulut gibidir, <br>
+      Güneş dostluktur, dağıtır gider. <br>
+      Bir gülümse yeter Şeyma, <br>
+      Kalbim hemen şenleniverir! 🌸
+    </p>
+
+    <div class="heart">💞</div>
+
+    <button onclick="showEnvelope()">Barışalım mı? 😇</button>
+
+    <div id="envelope" onclick="showPoem()">
+      <div class="envelope"></div>
+      <p style="margin-top:10px;">💌 Zarfa tıkla, içinden sana bir şey var 💌</p>
+    </div>
+
+    <div id="poem">
+      <h3>💐 Teşekkür Şiiri 💐</h3>
+      <p>
+        Gönül kırmak kolay, onarmak zor, <br>
+        Sen affettin ya, dünya cennet olur. <br>
+        Teşekkür ederim canım arkadaşım, <br>
+        Dostlukla güzelleşir her bir yolumuz! 💕
+      </p>
+    </div>
+  </div>
+
+<script>
+  function showEnvelope() {
+    document.getElementById('envelope').style.display = 'block';
+  }
+
+  function showPoem() {
+    document.getElementById('poem').style.display = 'block';
+    document.getElementById('envelope').style.display = 'none';
+    document.body.style.background = 'linear-gradient(135deg, #a1c4fd, #c2e9fb)';
+  }
+</script>
+
+</body>
+</html>
